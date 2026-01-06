@@ -6,7 +6,7 @@ A sleek, modern frontend project built with **Vite** and **React**. This reposit
 
 ## 📸 Screenshot
 
-![App screenshot](public/screenshot.png)
+![App screenshot](public/images/screenshot.png)
 
 ## ✨ Features
 
